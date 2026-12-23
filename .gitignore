@@ -167,3 +167,4 @@ env/
 
 # Python environment files
 .python-version
+.DS_Store
